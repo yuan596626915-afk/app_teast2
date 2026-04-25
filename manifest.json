@@ -1,0 +1,8 @@
+{
+  "name": "工程现场远程监控终端",
+  "short_name": "现场监控",
+  "display": "standalone",
+  "start_url": "./index.html",
+  "background_color": "#f2f5f7",
+  "theme_color": "#1769aa"
+}
